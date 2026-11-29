@@ -6,7 +6,7 @@
 // so no function here takes a user id any more.
 
 // VITE_API_URL is baked in when you run `npm run build` (see frontend/.env.example).
-const BASE_URL = (import.meta.env.VITE_API_URL || 'http://localhost:8000').replace(/\/+$/, '')
+const BASE_URL = (import.meta.env.VITE_API_URL || 'https://coderev-5s65.onrender.com').replace(/\/+$/, '')
 const TOKEN_KEY = 'CodeRev_token'
 
 class ApiError extends Error {
